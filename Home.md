@@ -3,10 +3,11 @@
 Unusual Chests are chests that contain randomly generated items, with enchantments and rarities. Generate as many Unusual Chests as you desire, but you'll need to find the right material to act as a key in order to open the chest. Give Unusual Chests as rewards to your players, and watch them scour your server to find keys to get their loot.
 
 ## uChests Links
-* Tutorial
-* Commands
-* Permissions
-* Configuration
+* [Tutorial] (https://github.com/austinpilz/uChests/wiki/Setup---Tutorial)
+* [Commands] (https://github.com/austinpilz/uChests/wiki/Commands)
+* [Permissions] (https://github.com/austinpilz/uChests/wiki/Permissions)
+* [Dependencies] (https://github.com/austinpilz/uChests/wiki/Dependencies)
+* [API] (https://github.com/austinpilz/uChests/wiki/API)
 * [uChests Spigot Page] (http://uchests.austinpilz.com)
 
 ## Issues / Support
