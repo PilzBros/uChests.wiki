@@ -6,7 +6,7 @@ It is highly recommend that you place the following soft depend line in your plu
 
 `softdepend: [uChests]`
 
-## API Hookin
+## API Hook
 
     Plugin uChests = getServer().getPluginManager().getPlugin("uChests"); //Gets plugin instance from server
     if ((uChests != null) && uChests.isEnabled()) //Ensures it has been loaded and enabled successfully
