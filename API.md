@@ -1,4 +1,3 @@
-# uChests API
 The uChests API allows you to use your plugin to send uChests to players directly without having to execute any commands in game. 
 
 ## Soft Depend
