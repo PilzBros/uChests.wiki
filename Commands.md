@@ -1,5 +1,3 @@
-# uChests Commands
-## Admin Commands
 * `/uchest` - Get unusual chest
 * `/uchest get` - Get unusal chest
 * `/uchest give [player]` - Give specified player an unusual chest
